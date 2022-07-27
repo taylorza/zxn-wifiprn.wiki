@@ -33,6 +33,12 @@ If you used a channel other than 3 you can explicitly specify the channel to pri
 
 Note, since we are explicitly specifying the channel we can just use the standard `PRINT` statement.
 
+# Limitations
+1. Currently limited to printing text only
+2. Uses the standard printer font so it will not print UDGs and other extended characters. I am considering adding in a convention for things like UDGs to emit something that indicates that this is graphics character. One of the books I have replaces all UDGs/Graphics characters with gA, gB, g8 etc. indicating which graphic character is represented.
+3. Some language specific characters like the `©` and `£` will likely not print the correct symbol. I need to look at mapping those to their unicode equivalents...
+4. Did I mention it is text only?
+
 # Tested Printers
 |Manufacturer|Model|Working|Not Working|Notes|
 |------------|-----|-------|-----------|-----|
