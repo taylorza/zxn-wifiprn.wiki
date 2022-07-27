@@ -1,6 +1,10 @@
 # Wifi Printer Driver
 wifiprn.drv is an installable driver that enables printing directly to your network printer from your ZX Spectrum Next.
 
+The latest release can be found at the following URL
+
+Releases: [https://github.com/taylorza/zxn-wifiprn/releases](https://github.com/taylorza/zxn-wifiprn/releases?fbclid=IwAR3OhYTcQFM2l3iBWZ5F0_z-xLGUrRoSNfK0ecXd7QkmkQJTcbYd9D2m88g)
+
 # Installing the Driver
 1. Make sure your ZX Spectrum Next has been joined to your wifi network. 
 2. Copy the driver file onto your ZX Spectrum Next SD Card. 
