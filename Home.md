@@ -43,3 +43,4 @@ Note, since we are explicitly specifying the channel we can just use the standar
 |Manufacturer|Model|Working|Not Working|Notes|
 |------------|-----|-------|-----------|-----|
 |EPSON|WF-3520|:white_check_mark:|||
+|Hewlett Packard|HP OfficeJet Pro 7720|:white_check_mark:|||
