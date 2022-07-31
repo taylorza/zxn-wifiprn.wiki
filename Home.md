@@ -13,7 +13,7 @@ Releases: [https://github.com/taylorza/zxn-wifiprn/releases](https://github.com/
 `.install wifiprn.drv`
 
 4. Tell the driver what your printer's IP address is.
-For this we will open channel #3, which is the default printer channel, and configure the IP address used by the driver using the following command
+For this, we will open channel #3, which is the default printer channel, and configure the IP address used by the driver using the following command
 
 `open #3,"d>P>[printer IP address]"`
 
@@ -39,8 +39,14 @@ Note, since we are explicitly specifying the channel we can just use the standar
 3. Some locale-specific characters like the `©` and `£` will likely not print the correct symbol. I need to look at mapping those to their Unicode equivalents...
 4. Did I mention it is text only?
 
+# Printing to Local USB Printers
+If your printer is connected directly to your machine and is not available on the network you can run a small utility called `WinPrinterServer` that will accept the network connection and forward the print job to your locally connected printer.
+
+Get the latest version of WinPrinterServer from the [GitHub Releases](https://github.com/taylorza/WinPrintServer/releases)
+
 # Tested Printers
 |Manufacturer|Model|Working|Not Working|Notes|
 |------------|-----|-------|-----------|-----|
 |EPSON|WF-3520|:white_check_mark:|||
+|Hewlett-Packard|HP Color LaserJet CM1312 Multifunction Printer|:white_check_mark:||Tested using WinPrinterServer|
 |Hewlett-Packard|HP OfficeJet Pro 7720|:white_check_mark:|||
