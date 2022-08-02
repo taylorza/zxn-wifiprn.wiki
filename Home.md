@@ -50,3 +50,4 @@ Get the latest version of WinPrinterServer from the [GitHub Releases](https://gi
 |EPSON|WF-3520|:white_check_mark:|||
 |Hewlett-Packard|HP Color LaserJet CM1312 Multifunction Printer|:white_check_mark:||Tested using WinPrinterServer|
 |Hewlett-Packard|HP OfficeJet Pro 7720|:white_check_mark:|||
+|Hewlett-Packard|HP Officejet Pro 8600 N911a|:white_check_mark:|||
