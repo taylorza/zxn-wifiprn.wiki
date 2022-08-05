@@ -47,6 +47,7 @@ Get the latest version of WinPrinterServer from the [GitHub Releases](https://gi
 # Tested Printers
 |Manufacturer|Model|Working|Not Working|Notes|
 |------------|-----|-------|-----------|-----|
+|EPSON|EPSON ECOTANK L575|:white_check_mark:|||
 |EPSON|WF-3520|:white_check_mark:|||
 |Hewlett-Packard|HP Color LaserJet CM1312 Multifunction Printer|:white_check_mark:||Tested using WinPrinterServer|
 |Hewlett-Packard|HP OfficeJet Pro 7720|:white_check_mark:|||
