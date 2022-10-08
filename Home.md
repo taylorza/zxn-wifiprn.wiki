@@ -48,11 +48,11 @@ Get the latest version of WinPrinterServer from the [GitHub Releases](https://gi
 |Manufacturer|Model|Working|Notes|
 |------------|-----|-------|-----|
 |Canon|Canon Pixma TR7520|:x:|Printer activated but did not print.|
-|EPSON|EPSON ECOTANK L575|:heavy_check_mark:||
-|EPSON|EPSON L4160|:heavy_check_mark:||
-|EPSON|EPSON SX435W|:heavy_check_mark:||
-|EPSON|EPSON WF-3520|:heavy_check_mark:||
-|EPSON|EPSON XP-342|:heavy_check_mark:||
+|EPSON|Epson ECOTANK L575|:heavy_check_mark:||
+|EPSON|Epson L4160|:heavy_check_mark:||
+|EPSON|Epson SX435W|:heavy_check_mark:||
+|EPSON|Epson WF-3520|:heavy_check_mark:||
+|EPSON|Epson XP-342|:heavy_check_mark:||
 |Hewlett-Packard|HP Color LaserJet CM1312 Multifunction Printer|:heavy_check_mark:|Tested using WinPrinterServer|
 |Hewlett-Packard|HP OfficeJet Pro 7720|:heavy_check_mark:||
 |Hewlett-Packard|HP Officejet Pro 8600 N911a|:heavy_check_mark:||
