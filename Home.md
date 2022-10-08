@@ -49,7 +49,7 @@ Get the latest version of WinPrinterServer from the [GitHub Releases](https://gi
 |------------|-----|-------|-----|
 |Canon|Canon Pixma TR7520|:x:|Printer activated but did not print.|
 |EPSON|EPSON ECOTANK L575|:heavy_check_mark:||
-|EPSON|Epson L4160|:heavy_check_mark:||
+|EPSON|EPSON L4160|:heavy_check_mark:||
 |EPSON|EPSON SX435W|:heavy_check_mark:||
 |EPSON|EPSON WF-3520|:heavy_check_mark:||
 |EPSON|EPSON XP-342|:heavy_check_mark:||
