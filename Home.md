@@ -52,6 +52,7 @@ Get the latest version of WinPrinterServer from the [GitHub Releases](https://gi
 |EPSON|Epson L4160|:heavy_check_mark:||
 |EPSON|EPSON SX435W|:heavy_check_mark:||
 |EPSON|EPSON WF-3520|:heavy_check_mark:||
+|EPSON|EPSON XP-342|:heavy_check_mark:||
 |Hewlett-Packard|HP Color LaserJet CM1312 Multifunction Printer|:heavy_check_mark:|Tested using WinPrinterServer|
 |Hewlett-Packard|HP OfficeJet Pro 7720|:heavy_check_mark:||
 |Hewlett-Packard|HP Officejet Pro 8600 N911a|:heavy_check_mark:||
