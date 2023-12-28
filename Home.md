@@ -33,6 +33,11 @@ If you used a channel other than 3 you can explicitly specify the channel to pri
 
 Note, since we are explicitly specifying the channel we can just use the standard `PRINT` statement.
 
+# Driver Commands
+|CMD ID|Command|Arguments|Example|
+|------|-------|---------|-------|
+| 1 |Set Max Line Length |Max Line Length|`DRIVER 80, 1, 32`<br>80 Driver ID for the printer driver<br>1 Command ID to set the max line length<br>32 The desired line length |
+
 # Limitations
 1. Currently limited to printing text only
 2. Uses the standard printer font so it will not print UDGs and other extended characters. I am considering adding in a convention for UDGs and the graphics characters to emit something that indicates the type of character. One of the books I have replaces all UDGs/Graphics characters with gA, gB, g8 etc. indicating which graphic character is represented.
