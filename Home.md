@@ -62,7 +62,7 @@ Get the latest version of WinPrinterServer from the [GitHub Releases](https://gi
 |Hewlett-Packard|HP Color LaserJet CM1312 Multifunction Printer|:heavy_check_mark:|Tested using WinPrinterServer|
 |Hewlett-Packard|HP Color LaserJet Pro 400|:heavy_check_mark:||
 |Hewlett-Packard|HP Color LaserJet Pro MFP M283fdw|:heavy_check_mark:||
-|Hewlett-Packard|HP Envy 5547|:x:|Under investigation|
+|Hewlett-Packard|HP Envy 5547|:x:|Printer activated but did not print. Under investigation|
 |Hewlett-Packard|HP OfficeJet Pro 7720|:heavy_check_mark:||
 |Hewlett-Packard|HP Officejet Pro 8600 N911a|:heavy_check_mark:||
 
