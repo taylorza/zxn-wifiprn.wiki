@@ -37,7 +37,8 @@ Note, since we are explicitly specifying the channel we can just use the standar
 |CMD ID|Command|Arguments|Example|
 |------|-------|---------|-------|
 | 1 |Set Max Line Length |Max Line Length|`DRIVER 80, 1, 32`<br>80 Driver ID for the printer driver<br>1 Command ID to set the max line length<br>32 The desired line length |
-| 2 |Disable CR translation to CRLF|
+| 2 |Disable CR translation to CRLF|State|Disable the CR translation<br>`DRIVER 80, 2, 1`<br>Enable CR translation (default)<br>`DRIVER 80, 2, 0`|
+
 
 # Limitations
 1. Currently limited to printing text only
