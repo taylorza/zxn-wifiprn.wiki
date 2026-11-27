@@ -67,4 +67,5 @@ Get the latest version of WinPrinterServer from the [GitHub Releases](https://gi
 |Hewlett-Packard|HP Envy 5547|:x:|Printer activated but did not print. Under investigation|
 |Hewlett-Packard|HP OfficeJet Pro 7720|:heavy_check_mark:||
 |Hewlett-Packard|HP Officejet Pro 8600 N911a|:heavy_check_mark:||
+|OKI|OKI MC563DN|:heavy_check_mark:||
 
